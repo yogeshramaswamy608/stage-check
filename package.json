@@ -1,0 +1,23 @@
+{
+  "name": "stage-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Names the build stage that sends a JavaScript error to the wrong source line, before release. Local only.",
+  "author": "Yogesh Ramaswamy",
+  "license": "MIT",
+  "bin": {
+    "stage-check": "bin/stage-check.cjs"
+  },
+  "scripts": {
+    "test": "node test/fixtures.cjs test/.fixtures && node test/run.cjs test/.fixtures"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "source-map-js": "1.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.5"
+  }
+}

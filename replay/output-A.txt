@@ -1,0 +1,17 @@
+Worker error
+Expected: server/api/error.ts:2:1
+FAIL, stage 1. The event selected the map of .output/server/chunks/routes/api/error.mjs. The lookup stopped at dist/index.js:9530:13.
+  Stage 1: FAIL. Debug ID 3f2ea5ac-61f4-4254-8d49-a89ef489421a belongs to .output/server/chunks/routes/api/error.mjs (its only runtime registration), not to dist/index.js.
+  Stage 2: PASS. The maps reach server/api/error.ts:2:1.
+    map dist/index.js.map (684029 characters of mappings): dist/index.js:9530:13 -> server/api/error.ts:2:1
+  Clue only: dist/index.js registers 19 debug IDs at runtime; its own ID is 23f16970-1cce-56f6-a155-02603dfb2b31.
+
+Server-render error
+Expected: app/app.vue:4:3
+FAIL, stages 1 and 2. The event selected the map of .output/server/chunks/routes/api/error.mjs. The lookup stopped at dist/index.js:3731:47. A separate check found no mappings in .output/server/chunks/build/server.mjs.map.
+  Stage 1: FAIL. Debug ID 3f2ea5ac-61f4-4254-8d49-a89ef489421a belongs to .output/server/chunks/routes/api/error.mjs (its only runtime registration), not to dist/index.js.
+  Stage 2: FAIL. The map .output/server/chunks/build/server.mjs.map has no mappings.
+    map dist/index.js.map (684029 characters of mappings): dist/index.js:3731:47 -> .output/server/chunks/build/server.mjs:1:123798
+    map .output/server/chunks/build/server.mjs.map (0 characters of mappings): .output/server/chunks/build/server.mjs:1:123798 -> no position
+    an earlier map still lists the expected source: node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs.map (45575 characters of mappings)
+  Clue only: dist/index.js registers 19 debug IDs at runtime; its own ID is 23f16970-1cce-56f6-a155-02603dfb2b31.

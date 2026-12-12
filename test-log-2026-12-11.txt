@@ -1,0 +1,56 @@
+stage-check 0.1.0 test log, Fri Dec 11, 2026 (Linux x64, Node v22.23.5)
+
+ok      ok / ok: verdict PASS
+ok      ok / ok: exit code 0
+ok      ok / ok: prints "PASS. The lookup reached src/app.js:3:11."
+ok      wrong-id / wrong-id: verdict FAIL, stage 1
+ok      wrong-id / wrong-id: exit code 1
+ok      wrong-id / wrong-id: prints "The event selected the map of mid/app.mjs."
+ok      empty-mid-map / empty-mid-map: verdict FAIL, stage 2
+ok      empty-mid-map / empty-mid-map: exit code 1
+ok      empty-mid-map / empty-mid-map: prints "A separate check found no mappings in mid/app.mjs.map."
+ok      final-not-chained / final-not-chained: verdict FAIL, final map
+ok      final-not-chained / final-not-chained: exit code 1
+ok      final-not-chained / final-not-chained: prints "The intermediate maps reach src/app.js:3:11"
+ok      missing-mid-map / missing-mid-map: verdict INCONCLUSIVE
+ok      missing-mid-map / missing-mid-map: exit code 2
+ok      missing-mid-map / missing-mid-map: prints "Missing input: the map of mid/app.mjs (mid/app.mjs.map)."
+ok      no-debug-id / no-debug-id: verdict INCONCLUSIVE
+ok      no-debug-id / no-debug-id: exit code 2
+ok      no-debug-id / no-debug-id: prints "Missing input: the runtime debug ID the event carried."
+ok      missing-folder / missing-folder: verdict INCONCLUSIVE
+ok      missing-folder / missing-folder: exit code 2
+ok      missing-folder / missing-folder: prints "Note: output folder dist was not found"
+ok      A / Worker error: verdict FAIL, stage 1
+ok      A / Worker error: exit code 1
+ok      A / Worker error: prints "The lookup stopped at dist/index.js:9530:13."
+ok      A / Server-render error: verdict FAIL, stages 1 and 2
+ok      A / Server-render error: exit code 1
+ok      A / Server-render error: prints "A separate check found no mappings in .output/server/chunks/build/server.mjs.map."
+ok      B / Worker error: verdict PASS
+ok      B / Worker error: exit code 1
+ok      B / Worker error: prints "PASS. The lookup reached server/api/error.ts:2:1."
+ok      B / Server-render error: verdict FAIL, stage 2
+ok      B / Server-render error: exit code 1
+ok      B / Server-render error: prints "The lookup stopped at .output/server/chunks/build/server.mjs:1:"
+ok      ok: no .env file touched (23 reads)
+ok      ok: read only the case file and its output folders
+ok      wrong-id: no .env file touched (23 reads)
+ok      wrong-id: read only the case file and its output folders
+ok      empty-mid-map: no .env file touched (24 reads)
+ok      empty-mid-map: read only the case file and its output folders
+ok      final-not-chained: no .env file touched (24 reads)
+ok      final-not-chained: read only the case file and its output folders
+ok      missing-mid-map: no .env file touched (23 reads)
+ok      missing-mid-map: read only the case file and its output folders
+ok      no-debug-id: no .env file touched (22 reads)
+ok      no-debug-id: read only the case file and its output folders
+ok      missing-folder: no .env file touched (14 reads)
+ok      missing-folder: read only the case file and its output folders
+ok      A: no .env file touched (92 reads)
+ok      A: read only the case file and its output folders
+ok      B: no .env file touched (92 reads)
+ok      B: read only the case file and its output folders
+ok      ok under --permission: read limited to the outputs, no write granted
+
+all expectations kept

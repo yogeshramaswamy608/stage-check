@@ -1,0 +1,8 @@
+{
+  "root": ".",
+  "outputs": ["dist", ".output/server", "node_modules/.cache/nuxt/.nuxt/dist/server"],
+  "errors": [
+    { "name": "Worker error", "file": "dist/index.js", "line": 9530, "column": 13, "debug_id": "3f2ea5ac-61f4-4254-8d49-a89ef489421a", "expected": "server/api/error.ts:2:1" },
+    { "name": "Server-render error", "file": "dist/index.js", "line": 3731, "column": 47, "debug_id": "3f2ea5ac-61f4-4254-8d49-a89ef489421a", "expected": "app/app.vue:4:3" }
+  ]
+}
