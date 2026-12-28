@@ -78,7 +78,9 @@ One repository was replayed. Each lookup was made locally with source-map-js, th
 
 ## Who did what
 
-See docs/ai_use.md.
+**What the author, Yogesh Ramaswamy, did.** He had the idea that a check run before a release can name the build stage that sends an error to the wrong source line, set the rule for each of the two stages, answered eight design questions, wrote the four expected outputs before the check was built, decided to publish it, and read this page and `docs/ai_use.md` after the publish, on Sat Dec 12, 2026.
+
+**AI use.** Under his direction, Claude (Anthropic) ran the replay builds and wrote the code, the tests, the replay scripts, the result files and the text of this page and of `docs/ai_use.md`.
 
 ## License
 
